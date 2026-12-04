@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@563&display=swap');
+table{
+	vertical-align: top;
+	align-items: center;
+	border-spacing: 10px;
+}
+.tabla-valores{
+	border-spacing: 15px;
+	vertical-align: top;
+}
+.tabla-valores h2,
+.tabla-valores img,
+.tabla-valores td{
+	vertical-align: top;
+	text-align: left;
+}
+.tabla-encabezado td,
+.tabla-encabezado img,
+.tabla-encabezado a,
+.tabla-encabezado div{
+	vertical-align: center;
+	text-align: center;
+	color: white;
+	box-shadow: none;
+}
+.tabla-encabezado{
+	vertical-align: center;
+	align-items: center;
+}
+.tabla-footer img,
+.tabla-footer{
+	vertical-align: center;
+	align-items: center;
+}
+.tabla-servicios td,
+.tabla-servicios img{
+	box-shadow: none;
+	vertical-align: top;
+	text-align: center;
+}
+.boton{
+	background-color: #9999cc;
+	border-radius: 50px;
+	font-size: 22px;
+}
+td img{
+	border-radius: 15px;
+	box-shadow: 8px 8px 8px 0px #CBAFD9;
+}
+td{
+	align-items: center;
+	text-align: justify;
+}
+body{
+	background-color: #F9F0FF;
+	font-family: "Quicksand";
+	color: #2B0048;
+	margin: 0;
+  padding: 0;
+}
+.quicksand-<uniquifier> {
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 563;
+  font-style: normal;
+}
+h1{
+	font-size: 50px;
+	font-weight: 700;
+}
+p{
+	font-size: 18px;
+}
+footer{
+	background-color: #B189C7;
+}
+img{
+	box-sizing: border-box;
+}
