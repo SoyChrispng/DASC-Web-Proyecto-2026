@@ -31,6 +31,8 @@ table{
 .tabla-footer{
 	vertical-align: center;
 	align-items: center;
+	color: white;
+	box-shadow: none;
 }
 .tabla-servicios td,
 .tabla-servicios img{
@@ -106,8 +108,9 @@ p{
 	font-size: 18px;
 }
 footer{
-	background-color: #B189C7;
+	background-color: #2B0048;
 }
 img{
 	box-sizing: border-box;
+	color: white;
 }
